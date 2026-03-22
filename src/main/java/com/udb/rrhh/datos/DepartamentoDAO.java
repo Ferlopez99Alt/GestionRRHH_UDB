@@ -7,8 +7,6 @@ package com.udb.rrhh.datos;
 import com.udb.rrhh.modelo.Departamento;
 import com.udb.rrhh.utilidades.Conexion;
 import java.sql.*;
-import java.util.ArrayList;
-import java.util.List;
 
 /**
  *
